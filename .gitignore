@@ -1,0 +1,36 @@
+# Dependencies
+.venv/
+uv.lock
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Linters and tools
+.ruff_cache/
+.ty_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agent docs
+AGENTS.md
+
+# Project-specific
+docs/
+.github/
+
+# TODO
+TODO.txt

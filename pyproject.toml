@@ -1,0 +1,54 @@
+[project]
+name = "hackercalc"
+version = "0.1.0"
+description = "TUI calculator for cybersecurity engineers"
+requires-python = ">=3.13"
+dependencies = [
+    "textual>=1.0.0",
+]
+
+[project.scripts]
+hackercalc = "main:run"
+
+[tool.pytest]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "ANN001",  # missing-type-function-argument
+    "ANN201",  # missing-return-type
+    "D100",    # undocumented-public-function
+    "D101",    # undocumented-public-method
+    "D102",    # undocumented-public-method
+    "D103",    # undocumented-magic-method
+    "D203",    # one-blank-line-before-class-method
+    "D213",    # multiline-summary-second-line
+    "FBT",     # boolean-type-hint-param
+    "PLR0913", # too-many-arguments
+    "T201",    # print
+    "EM101",   # exception-message-raw
+    "COM812",  # trailing-comma-on-first
+    "ISC001",  # implicit-string-concat
+    "E501",    # line-too-long
+    "PLR2004", # magic-value-comparison
+    "INP001",  # implicit-namespace-update
+    "RUF012",  # zip-dict-instead-of-init
+    "W191",    # indentation
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101", "SLF001", "ERA001"]
+"ui/app.py" = ["SLF001"]
+
+[tool.ty.rules]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.15.12",
+    "ty>=0.0.32",
+]
