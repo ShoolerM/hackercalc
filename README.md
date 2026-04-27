@@ -1,8 +1,11 @@
 # HackerCalc
 
-HackerCalc is a terminal calculator built for security and reverse-engineering workflows.
-It evaluates Python expressions and immediately shows multiple numeric representations so
-you can move between decimal, binary, hex, and ASCII without context switching.
+It's essentially a TUI wrapper around the python interpreter, allowing you to display results
+in various formats, quickly switching between common display types you might see when examining memory.
+Show outputs as hex, binary, int, float, and ascii.
+Quickly switch between big and little endian, signed and unsigned.
+You can also switch between display as nibbles, bytes, words, dwords, and qwords.
+Easily yank out desired results to the system clipboard for updating your own scripts!
 
 ## What The Project Does
 
